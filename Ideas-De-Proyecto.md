@@ -3,7 +3,7 @@ Welcome to the ideas- wiki!
 **Ideas 1.** _Aplicaciones para el voluntariado_:
 Plataformas que conecten a personas interesadas en hacer trabajo voluntario con organizaciones que necesitan ayuda.
 
-**Ideas 2. ** _Aplicaciones para la gestión de residuos: _
+**Ideas 2.** _Aplicaciones para la gestión de residuos:_
 Plataformas que promuevan el reciclaje, la gestión adecuada de residuos sólidos y la conciencia ambiental en comunidades urbanas y rurales.
 
 **Idea 3.** _Aplicaciones para la seguridad vial:_ 
