@@ -1,4 +1,5 @@
 Welcome to the ideas- wiki!
+
 **Ideas 1.** _Aplicaciones para el voluntariado_:
 Plataformas que conecten a personas interesadas en hacer trabajo voluntario con organizaciones que necesitan ayuda.
 
